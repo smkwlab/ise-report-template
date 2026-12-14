@@ -15,3 +15,8 @@ on:
 jobs:
   validate:
     uses: smkwlab/.github/.github/workflows/html-validation.yml@v1
+    # Grants exactly what the reusable workflow declares. A caller that
+    # grants less is rejected when the run starts.
+    permissions:
+      contents: read
+      pull-requests: write
